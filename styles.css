@@ -1,0 +1,80 @@
+*
+{
+    font-family:Arial,sans-serif;
+    text-align: center;
+}
+
+body 
+{
+    background-color:LightCyan;
+}
+
+header,footer
+{
+    background-color:SteelBlue;
+    color:white;
+    padding:10px;   
+}
+
+article
+{
+    padding-top:40px;
+    margin:1%
+}
+
+@media (min-width: 800px) 
+{
+  article 
+  {
+    width: 30%;
+    display: inline-block;
+    vertical-align: top;
+  }
+}
+
+@media (max-width: 799px) 
+{
+  article 
+  {
+    width: 98%;
+    display: block;
+  }
+}
+
+.pierwszy
+{
+    background-color:DodgerBlue;
+}
+
+.drugi
+{
+    background-color:LimeGreen;
+}
+
+.trzeci
+{
+   background-color:DarkOrchid; 
+}
+
+img
+{
+    width:70%;
+}
+
+p
+{
+    padding:20px;
+}
+
+table 
+{
+  margin: 0 auto; 
+  width: 70%;    
+  border: 1px solid SteelBlue; 
+}
+
+table tr:hover 
+{
+  background-color: SteelBlue;
+  color: white;
+}
